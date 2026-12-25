@@ -8,29 +8,29 @@
 class Ankka < Formula
   desc "Command-line client for ankka, a serverless platform for agentic AI"
   homepage "https://docs.ankka.cloud/"
-  version "0.22.0"
+  version "0.23.0"
   license "Apache-2.0"
 
   # One native executable per platform, needing no JVM.
   on_macos do
     on_arm do
       url "https://github.com/ankka-cloud/ankka/releases/download/v#{version}/ankka-cli-#{version}-macos-arm64.tar.gz"
-      sha256 "33ae1dc96658dde5865e4a8b7ec5ef73cd0a513c71fe2792b9013c1c1ae154e6" # macos-arm64
+      sha256 "66efbe7c2ac7165b587ffa7b4049180c2daebbf5f714fda8b66930ba43168080" # macos-arm64
     end
     on_intel do
       url "https://github.com/ankka-cloud/ankka/releases/download/v#{version}/ankka-cli-#{version}-macos-x64.tar.gz"
-      sha256 "c7d2e5801bd89a898af235e1e607d8d21b4327b951088c1074610773ecd78757" # macos-x64
+      sha256 "839f5fc25a81480b85f3fb4c51fe93d300bbc19eaac9ffb55a229ef12a1f0d1d" # macos-x64
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ankka-cloud/ankka/releases/download/v#{version}/ankka-cli-#{version}-linux-arm64.tar.gz"
-      sha256 "5f27374adb04b50d41f9a49677edbd3540acd4499df2b6aeafd99145d728f7fe" # linux-arm64
+      sha256 "728aa37ec242a5ae50f918b8c9e3f9f31fbe0315006191af1b94eb874e5374c2" # linux-arm64
     end
     on_intel do
       url "https://github.com/ankka-cloud/ankka/releases/download/v#{version}/ankka-cli-#{version}-linux-x64.tar.gz"
-      sha256 "4329f4509d98fed01ba5cd2eebf659eebf7722f48d1b8268edc2b31c93df68d6" # linux-x64
+      sha256 "7d199de16ca53cc44a4af45e80f2d99ae2b55c6310824508fdbff577ecfb4697" # linux-x64
     end
   end
 
